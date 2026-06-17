@@ -9,6 +9,8 @@ RAG structurally cannot.
 chunk-similarity answers. A vector store has no notion of "cites". PaperTrail routes
 structural queries to Cypher traversals and measures the difference.
 
+![Landing Page](landing_page.jpeg)
+
 ---
 
 ## Eval results (20 queries, real numbers)
@@ -26,6 +28,8 @@ search); PaperTrail edges slightly on LLM-judged correctness.
 Correctness is LLM-judged (Groq llama-3.3-70b-versatile as judge), not
 ground-truth labelled — treat it as directional signal. Full per-query breakdowns
 and judge reasoning are in `evals/results.json`.
+
+![Eval Scores](eval_scores.jpeg)
 
 ---
 
@@ -50,6 +54,8 @@ These queries return correct, complete results in the live system:
 > "What papers directly cite 'DistilBERT, a distilled version of BERT'?"
 
 → 17 papers via graph traversal. Vector search: 0 of 5.
+
+![Retrieval and Knowledge Graph](retrival_and_knowledge_graph.jpeg)
 
 ---
 
