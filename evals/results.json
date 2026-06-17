@@ -1,0 +1,1008 @@
+{
+  "summary": {
+    "single-hop": {
+      "papertrail": {
+        "avg_recall": 0.42000000000000004,
+        "avg_correctness": 0.8800000000000001
+      },
+      "baseline": {
+        "avg_recall": 0.42000000000000004,
+        "avg_correctness": 0.8300000000000001
+      }
+    },
+    "multi-hop": {
+      "papertrail": {
+        "avg_recall": 1.0,
+        "avg_correctness": 0.95
+      },
+      "baseline": {
+        "avg_recall": 0.0,
+        "avg_correctness": 0.0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "single_1",
+      "bucket": "single-hop",
+      "query": "What is the main contribution of 'Attention Is All You Need'?",
+      "expected_paper_ids": [
+        "W2626778328"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W3212386989",
+          "W3120633509",
+          "W2752386593",
+          "W3154414470",
+          "W2789541106"
+        ],
+        "recall": 0.0,
+        "answer": "The context is insufficient to answer the question about the main contribution of 'Attention Is All You Need'. The provided papers do not mention 'Attention Is All You Need' explicitly, and therefore, I cannot determine its main contribution based on the given information.",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without justification, despite the question being answerable based on general knowledge of the topic."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3212386989",
+          "W3120633509",
+          "W2752386593",
+          "W3154414470",
+          "W2789541106"
+        ],
+        "recall": 0.0,
+        "answer": "The context is insufficient to answer the question about the main contribution of 'Attention Is All You Need' as this specific paper is not listed in the CONTEXT PAPERS. The provided papers discuss various aspects of attention mechanisms but do not directly address the contributions of the paper 'Attention Is All You Need'.",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information about the main contribution of 'Attention Is All You Need'."
+      }
+    },
+    {
+      "id": "single_2",
+      "bucket": "single-hop",
+      "query": "What approach does 'Deep Residual Learning for Image Recognition' use to train very deep networks?",
+      "expected_paper_ids": [
+        "W2194775991"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W2194775991",
+          "W3197417533",
+          "W2805163084",
+          "W3116489684",
+          "W3137963805"
+        ],
+        "recall": 1.0,
+        "answer": "The approach used by 'Deep Residual Learning for Image Recognition' [W2194775991] to train very deep networks is a residual learning framework, which explicitly reformulates the layers as learning residual functions with reference to the layer inputs.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer accurately describes the residual learning approach used in 'Deep Residual Learning for Image Recognition' to train very deep networks."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W2194775991",
+          "W3197417533",
+          "W2805163084",
+          "W3116489684",
+          "W3137963805"
+        ],
+        "recall": 1.0,
+        "answer": "The approach used by 'Deep Residual Learning for Image Recognition' [W2194775991] to train very deep networks is a residual learning framework, where the layers are reformulated to learn residual functions with reference to the layer inputs. This allows for the training of substantially deeper networks than those used previously [W2194775991].",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer accurately describes the residual learning approach used to train very deep networks in 'Deep Residual Learning for Image Recognition'."
+      }
+    },
+    {
+      "id": "single_3",
+      "bucket": "single-hop",
+      "query": "What papers in this corpus discuss BERT-based language models?",
+      "expected_paper_ids": [
+        "W2978017171",
+        "W2936695845",
+        "W2966715458",
+        "W2980708516",
+        "W3008110149"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W3117866035",
+          "W2936695845",
+          "W2996403597",
+          "W2978017171",
+          "W2950130316"
+        ],
+        "recall": 0.4,
+        "answer": "The papers that discuss BERT-based language models are: \n- \"An Effective BERT-Based Pipeline for Twitter Sentiment Analysis: A Case Study in Italian\" [W3117866035], \n- \"BERTScore: Evaluating Text Generation with BERT\" [W2936695845] and its duplicate [W2996403597], \n- \"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter\" [W2978017171], \n- \"Leveraging BERT for Extractive Text Summarization on Lectures\" [W2950130316]. \n\nAll of these papers [W3117866035, W2936695845, W2996403597, W2978017171, W2950130316] mention BERT-based language models in their abstracts.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers key points in the reference by mentioning specific papers that discuss BERT-based language models."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3117866035",
+          "W2936695845",
+          "W2996403597",
+          "W2978017171",
+          "W2950130316"
+        ],
+        "recall": 0.4,
+        "answer": "The papers that discuss BERT-based language models in this corpus are: \n- \"An Effective BERT-Based Pipeline for Twitter Sentiment Analysis: A Case Study in Italian\" [W3117866035], \n- \"BERTScore: Evaluating Text Generation with BERT\" [W2936695845] and its duplicate [W2996403597], \n- \"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter\" [W2978017171], \n- \"Leveraging BERT for Extractive Text Summarization on Lectures\" [W2950130316]. \n\nAll of these papers [W3117866035, W2936695845, W2996403597, W2978017171, W2950130316] focus on utilizing BERT or its variants for various natural language processing tasks.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers key points in the reference by mentioning specific BERT-based models and their applications."
+      }
+    },
+    {
+      "id": "single_4",
+      "bucket": "single-hop",
+      "query": "What papers in this corpus survey or propose methods for object detection?",
+      "expected_paper_ids": [
+        "W2988916019",
+        "W3159196909",
+        "W2890715498",
+        "W2990578161",
+        "W3170778815"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W2988916019",
+          "W2890715498",
+          "W3159196909",
+          "W3174164794",
+          "W3199093552"
+        ],
+        "recall": 0.6,
+        "answer": "The papers that survey or propose methods for object detection in this corpus are [W2988916019], [W2890715498], [W3159196909], [W3174164794], and [W3199093552]. \n\n[W2988916019] and [W2890715498] are surveys of deep learning techniques for generic object detection [W2988916019] [W2890715498]. [W3159196909] is also a survey, but of modern deep learning-based object detection models [W3159196909]. \n\n[W3174164794] proposes a method for human-object interaction detection, a specific type of object detection [W3174164794]. [W3199093552] proposes a novel query design for transformer-based object detection [W3199093552]. \n\nNote that while [W3174164794] is focused on human-object interaction detection, it is still relevant to the broader topic of object detection.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, including surveys of generic object detection, modern deep-learning object detection models, and specific methods like transformer-based detectors."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W2988916019",
+          "W2890715498",
+          "W3159196909",
+          "W3174164794",
+          "W3199093552"
+        ],
+        "recall": 0.6,
+        "answer": "The papers that survey or propose methods for object detection in this corpus are [W2988916019], [W2890715498], [W3159196909], [W3174164794], and [W3199093552]. \n\n[W2988916019] and [W2890715498] are surveys of deep learning techniques for generic object detection [W2988916019] [W2890715498]. [W3159196909] is also a survey, but of modern deep learning-based object detection models [W3159196909]. \n\n[W3174164794] proposes a method for human-object interaction detection, a specific type of object detection [W3174164794]. \n\n[W3199093552] proposes a novel query design for transformer-based object detection [W3199093552]. \n\nNote that while [W3174164794] is focused on human-object interaction detection, it is still relevant to the broader topic of object detection.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, including surveys and proposals of object detection methods, such as deep learning techniques and transformer-based detectors."
+      }
+    },
+    {
+      "id": "single_5",
+      "bucket": "single-hop",
+      "query": "What papers in this corpus apply deep learning to time series forecasting or classification?",
+      "expected_paper_ids": [
+        "W2892035503",
+        "W3160936371",
+        "W3002709689",
+        "W3040211378",
+        "W3152753009"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W3022643593",
+          "W2892035503",
+          "W3002709689",
+          "W2996331899",
+          "W3198794504"
+        ],
+        "recall": 0.4,
+        "answer": "The papers that apply deep learning to time series forecasting or classification in this corpus are: \n- \"Time-series forecasting with deep learning: a survey\" [W3022643593], \n- \"Deep learning for time series classification: a review\" [W2892035503], \n- \"Deep Transformer Models for Time Series Forecasting: The Influenza Prevalence Case\" [W3002709689], \n- \"Temporal Fusion Transformers for interpretable multi-horizon time series forecasting\" [W2996331899], and \n- \"TCCT: Tightly-coupled convolutional transformer on time series forecasting\" [W3198794504]. \n\nThese papers all discuss the application of deep learning techniques to time series forecasting or classification, with some focusing on specific architectures like Transformers [W3002709689, W2996331899, W3198794504].",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference by listing specific papers that apply deep learning to time series forecasting or classification."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3022643593",
+          "W2892035503",
+          "W3002709689",
+          "W2996331899",
+          "W3198794504"
+        ],
+        "recall": 0.4,
+        "answer": "The papers that apply deep learning to time series forecasting or classification in this corpus are: \n- \"Time-series forecasting with deep learning: a survey\" [W3022643593], \n- \"Deep learning for time series classification: a review\" [W2892035503], \n- \"Deep Transformer Models for Time Series Forecasting: The Influenza Prevalence Case\" [W3002709689], \n- \"Temporal Fusion Transformers for interpretable multi-horizon time series forecasting\" [W2996331899], and \n- \"TCCT: Tightly-coupled convolutional transformer on time series forecasting\" [W3198794504]. \n\nThese papers all discuss the application of deep learning techniques to time series forecasting or classification [W3022643593, W2892035503, W3002709689, W2996331899, W3198794504].",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer accurately identifies and lists specific papers in the corpus that apply deep learning to time series forecasting or classification, covering key points in the reference."
+      }
+    },
+    {
+      "id": "single_6",
+      "bucket": "single-hop",
+      "query": "What papers in this corpus relate to protein structure prediction?",
+      "expected_paper_ids": [
+        "W3177828909",
+        "W3166142427",
+        "W3162614523",
+        "W3019745511",
+        "W3088578860"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W3162614523",
+          "W3171039768",
+          "W3177828909",
+          "W1632114991",
+          "W3088578860"
+        ],
+        "recall": 0.6,
+        "answer": "The papers that relate to protein structure prediction in this corpus are [W3162614523], [W3171039768], [W3177828909], and [W3088578860]. \n\n[W3162614523] discusses the use of machine learning in protein structure prediction [W3162614523], while [W3171039768] provides an overview of the protein structure prediction problem and its significance [W3171039768]. [W3177828909] presents a highly accurate method for protein structure prediction using AlphaFold [W3177828909]. \n\nAdditionally, [W3088578860] is related to protein structure, as it focuses on protein design using deep graph neural networks, which can be relevant to understanding protein structure and function [W3088578860]. \n\nOn the other hand, [W1632114991] appears to be unrelated to protein structure prediction, as it deals with building a large annotated corpus of English [W1632114991].",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer accurately identifies relevant papers and covers key points related to protein structure prediction, including machine learning applications and specific methods like AlphaFold."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3162614523",
+          "W3171039768",
+          "W3177828909",
+          "W1632114991",
+          "W3088578860"
+        ],
+        "recall": 0.6,
+        "answer": "The papers that relate to protein structure prediction in this corpus are [W3162614523], [W3171039768], [W3177828909], and [W3088578860]. \n\n[W3162614523] discusses the use of machine learning in protein structure prediction [W3162614523], while [W3171039768] provides an overview of the problem and approaches to solving it [W3171039768]. [W3177828909] presents a highly accurate method for protein structure prediction using AlphaFold [W3177828909]. \n\n[W3088578860] is related to protein design, which is closely tied to protein structure prediction, as it uses deep graph neural networks to design sequences that fold into a predetermined shape [W3088578860]. \n\nIn contrast, [W1632114991] appears to be unrelated to protein structure prediction, as it focuses on building a large annotated corpus of English [W1632114991].",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, including protein structure prediction, AlphaFold, and protein design with deep graph neural networks."
+      }
+    },
+    {
+      "id": "single_7",
+      "bucket": "single-hop",
+      "query": "What papers in this corpus discuss sequential or session-based recommendation?",
+      "expected_paper_ids": [
+        "W2996931760",
+        "W3133849783",
+        "W3206127589",
+        "W2994850640",
+        "W3035666843"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W2996931760",
+          "W3210938103",
+          "W3209048663",
+          "W2987999026",
+          "W3190794503"
+        ],
+        "recall": 0.2,
+        "answer": "The papers that discuss sequential or session-based recommendation in this corpus are:\n\n* \"Time Interval Aware Self-Attention for Sequential Recommendation\" [W2996931760], which explores sequential recommender systems that exploit the order of users' interactions to predict their next action.\n* \"Self-Supervised Graph Co-Training for Session-based Recommendation\" [W3210938103], which targets next-item prediction by exploiting user behaviors within a short time period in session-based recommendation.\n* \"Continuous-Time Sequential Recommendation with Temporal Graph Collaborative Transformer\" [W3209048663], which learns user/item embeddings based on time-ordered item purchasing sequences to model the evolution of user preference in sequential recommendation.\n* \"Dynamic Graph Neural Networks for Sequential Recommendation\" [W3190794503], which models user preference from historical sequences in sequential recommendation.\n\nNote that \"SDM\" [W2987999026] does not appear to discuss sequential or session-based recommendation specifically, as its abstract focuses on capturing users' precise preferences in large-scale recommender systems using item-based Collaborative Filtering methods.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, including specific papers that discuss sequential or session-based recommendation."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W2996931760",
+          "W3210938103",
+          "W3209048663",
+          "W2987999026",
+          "W3190794503"
+        ],
+        "recall": 0.2,
+        "answer": "The papers that discuss sequential or session-based recommendation in this corpus are:\n\n* \"Time Interval Aware Self-Attention for Sequential Recommendation\" [W2996931760], which explores sequential recommender systems that exploit the order of users' interactions to predict their next action.\n* \"Self-Supervised Graph Co-Training for Session-based Recommendation\" [W3210938103], which targets next-item prediction by exploiting user behaviors within a short time period in session-based recommendation.\n* \"Continuous-Time Sequential Recommendation with Temporal Graph Collaborative Transformer\" [W3209048663], which learns user/item embeddings based on time-ordered item purchasing sequences to model the evolution of user preference in sequential recommendation.\n* \"Dynamic Graph Neural Networks for Sequential Recommendation\" [W3190794503], which models user preference from historical sequences in sequential recommendation.\n\nThese papers all focus on sequential or session-based recommendation, using various techniques such as self-attention, graph co-training, temporal graph collaborative transformers, and dynamic graph neural networks.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, including specific papers and techniques related to sequential and session-based recommendation."
+      }
+    },
+    {
+      "id": "single_8",
+      "bucket": "single-hop",
+      "query": "What papers in this corpus apply transformers to video understanding?",
+      "expected_paper_ids": [
+        "W3126721948",
+        "W2806331055",
+        "W3043840704",
+        "W3154596443",
+        "W3196204467"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W3209859545",
+          "W3043840704",
+          "W3119786062",
+          "W3094502228",
+          "W3154596443"
+        ],
+        "recall": 0.4,
+        "answer": "Based on the provided context papers, the papers that apply transformers to video understanding are [W3043840704] \"Multi-modal Transformer for Video Retrieval\" [W3209859545] mentions the application of transformers to computational visual media, which includes video, but does not specifically focus on video understanding. [W3154596443] \"VATT: Transformers for Multimodal Self-Supervised Learning from Raw Video, Audio and Text\" also applies transformers to video understanding, in addition to audio and text. \n\nNote that [W3119786062] and [W3094502228] focus on image recognition and do not apply transformers to video understanding.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer accurately identifies papers that apply transformers to video understanding, such as a multi-modal transformer for video retrieval and VATT, while correctly excluding papers that do not focus on video understanding."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3209859545",
+          "W3043840704",
+          "W3119786062",
+          "W3094502228",
+          "W3154596443"
+        ],
+        "recall": 0.4,
+        "answer": "Based on the provided context papers, the papers that apply transformers to video understanding are [W3043840704] \"Multi-modal Transformer for Video Retrieval\" [W3043840704] and [W3154596443] \"VATT: Transformers for Multimodal Self-Supervised Learning from Raw Video, Audio and Text\" [W3154596443]. These papers specifically focus on applying transformer architectures to video data, with [W3043840704] focusing on video retrieval and [W3154596443] on multimodal self-supervised learning from raw video, audio, and text.",
+        "refused": false,
+        "correctness": 0.5,
+        "correctness_reasoning": "The answer is partially correct as it identifies some relevant papers, but it does not cover all key points mentioned in the reference, such as TimeSformer and video face-forgery detection."
+      }
+    },
+    {
+      "id": "single_9",
+      "bucket": "single-hop",
+      "query": "What papers in this corpus use transformers for medical image segmentation?",
+      "expected_paper_ids": [
+        "W3160284783",
+        "W3203841574",
+        "W3204255739",
+        "W3204614423",
+        "W3106906018"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W3188404242",
+          "W3204614423",
+          "W3160284783",
+          "W3197417533",
+          "W3151410070"
+        ],
+        "recall": 0.4,
+        "answer": "The papers that use transformers for medical image segmentation in this corpus are [W3204614423] \"UTNet: A Hybrid Transformer Architecture for Medical Image Segmentation\" [W3160284783] \"Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\". These two papers specifically focus on using transformer architectures for medical image segmentation tasks [W3204614423] [W3160284783]. \n\nWhile [W3188404242] \"TransMed: Transformers Advance Multi-Modal Medical Image Classification\" discusses the use of transformers in medical image analysis, it focuses on classification rather than segmentation [W3188404242]. \n\nThe other papers, [W3197417533] \"An overview of deep learning in medical imaging\" and [W3151410070] \"Automated radiology report generation using conditioned transformers\", do not specifically focus on medical image segmentation using transformers [W3197417533] [W3151410070].",
+        "refused": false,
+        "correctness": 0.8,
+        "correctness_reasoning": "The answer correctly identifies some papers using transformers for medical image segmentation, but misses other relevant papers like TransBTS, CoTr, and a few-shot segmentation prototype network mentioned in the reference."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3188404242",
+          "W3204614423",
+          "W3160284783",
+          "W3197417533",
+          "W3151410070"
+        ],
+        "recall": 0.4,
+        "answer": "The papers that use transformers for medical image segmentation in this corpus are [W3204614423] \"UTNet: A Hybrid Transformer Architecture for Medical Image Segmentation\" [W3160284783] \"Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation\". These two papers specifically focus on using transformer architectures for medical image segmentation tasks [W3204614423] [W3160284783]. \n\nWhile [W3188404242] \"TransMed: Transformers Advance Multi-Modal Medical Image Classification\" discusses the use of transformers in medical image analysis, it focuses on classification rather than segmentation [W3188404242]. \n\nThe other papers, [W3197417533] \"An overview of deep learning in medical imaging\" and [W3151410070] \"Automated radiology report generation using conditioned transformers\", do not specifically focus on medical image segmentation using transformers [W3197417533] [W3151410070].",
+        "refused": false,
+        "correctness": 0.8,
+        "correctness_reasoning": "The answer correctly identifies some papers using transformers for medical image segmentation, but misses other relevant papers like TransBTS, CoTr, and a few-shot segmentation prototype network mentioned in the reference."
+      }
+    },
+    {
+      "id": "single_10",
+      "bucket": "single-hop",
+      "query": "What papers in this corpus discuss neural machine translation?",
+      "expected_paper_ids": [
+        "W1902237438",
+        "W2525778437",
+        "W3107826490",
+        "W2594990650",
+        "W2767206889"
+      ],
+      "papertrail": {
+        "route_taken": "vector-only (single-hop: graph skipped)",
+        "retrieved_paper_ids": [
+          "W3133652505",
+          "W3180521376",
+          "W2601324753",
+          "W2798931235",
+          "W2594990650"
+        ],
+        "recall": 0.2,
+        "answer": "The papers that discuss neural machine translation in this corpus are: \n- \"Neural machine translation: A review of methods, resources, and tools\" [W3133652505], \n- \"Progress in Machine Translation\" [W3180521376], \n- \"Improving Neural Machine Translation with Conditional Sequence Generative Adversarial Nets\" [W2601324753], \n- \"Phrase-Based & Neural Unsupervised Machine Translation\" [W2798931235], and \n- \"Massive Exploration of Neural Machine Translation Architectures\" [W2594990650]. \n\nAll of these papers [W3133652505, W3180521376, W2601324753, W2798931235, W2594990650] mention neural machine translation, indicating its significance in the field of machine translation.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference by providing specific paper titles related to neural machine translation."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3133652505",
+          "W3180521376",
+          "W2601324753",
+          "W2798931235",
+          "W2594990650"
+        ],
+        "recall": 0.2,
+        "answer": "The papers that discuss neural machine translation in this corpus are: \n\"Neural machine translation: A review of methods, resources, and tools\" [W3133652505], \n\"Progress in Machine Translation\" [W3180521376], \n\"Improving Neural Machine Translation with Conditional Sequence Generative Adversarial Nets\" [W2601324753], \n\"Phrase-Based & Neural Unsupervised Machine Translation\" [W2798931235], and \n\"Massive Exploration of Neural Machine Translation Architectures\" [W2594990650]. \n\nAll of these papers [W3133652505, W3180521376, W2601324753, W2798931235, W2594990650] mention neural machine translation, indicating its significance in the field of machine translation.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference by providing specific paper titles related to neural machine translation."
+      }
+    },
+    {
+      "id": "multi_1",
+      "bucket": "multi-hop",
+      "query": "Which papers in this corpus cite both 'Attention Is All You Need' and 'Deep Residual Learning for Image Recognition'?",
+      "expected_paper_ids": [
+        "W3177828909",
+        "W3094502228",
+        "W3152893301",
+        "W2892035503",
+        "W2988916019"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (papers_citing_both): x='Attention Is All You Need' (W2626778328), y='Deep Residual Learning for Image Recognition' (W2194775991)",
+        "retrieved_paper_ids": [
+          "W3177828909",
+          "W3094502228",
+          "W3152893301",
+          "W2892035503",
+          "W2988916019",
+          "W3212386989",
+          "W3175515048",
+          "W2966715458",
+          "W3155072588",
+          "W2962369866",
+          "W3012871709",
+          "W2742947407",
+          "W2895340641",
+          "W3038930935",
+          "W3047855151",
+          "W3116489684",
+          "W2766453196",
+          "W3159196909",
+          "W3198659451",
+          "W3034722190",
+          "W2948210185",
+          "W3172942063",
+          "W3160694286",
+          "W2890952074",
+          "W3085990079"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that cite both 'Attention Is All You Need' [W2626778328] and 'Deep Residual Learning for Image Recognition' [W2194775991] are:\n\n1. \"Highly accurate protein structure prediction with AlphaFold\" [W3177828909] \n2. \"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\" [W3094502228] \n3. \"Graph neural networks: A review of methods and applications\" [W3152893301] \n4. \"Deep learning for time series classification: a review\" [W2892035503] \n5. \"Deep Learning for Generic Object Detection: A Survey\" [W2988916019] \n6. \"Attention mechanisms in computer vision: A survey\" [W3212386989] \n7. \"PVT v2: Improved baselines with pyramid vision transformer\" [W3175515048] \n8. \"ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks\" [W2966715458] \n9. \"Image Super-Resolution Via Iterative Refinement\" [W3155072588] \n10. \"Unsupervised Data Augmentation for Consistency Training\" [W2962369866] \n11. \"Heterogeneous Graph Transformer\" [W3012871709] \n12. \"Recent Trends in Deep Learning Based Natural Language Processing\" [W2742947407] \n13. \"PSANet: Point-wise Spatial Attention Network for Scene Parsing\" [W2895340641] \n14. \"Deepfakes and beyond: A Survey of face manipulation and fake detection\" [W3038930935] \n15. \"Earthquake transformer\u2014an attentive deep-learning model for simultaneous earthquake detection and phase picking\" [W3047855151] \n16. \"Training data-efficient image transformers & distillation through attention\" [W3116489684] \n17. \"Graph Attention Networks\" [W2766453196] \n18. \"A survey of modern deep learning based object detection models\" [W3159196909] \n19. \"Pre-trained models: Past, present and future\" [W3198659451] \n20. \"VectorNet: Encoding HD Maps and Agent Dynamics From Vectorized Representation\" [W3034722190] \n21. \"When Does Label Smoothing Help?\" [W2948210185] \n22. \"Scaling Vision Transformers\" [W3172942063] \n23. \"Conformer: Local Features Coupling Global Representations for Visual Recognition\" [W3160694286] \n24. \"Deep Audio-Visual Speech Recognition\" [W2890952074] \n25. \"Hypergraph convolution and hypergraph attention\" [W3085990079]\n\nAll of these papers cite both [W2626778328] and [W2194775991] as per the given context relationships.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, listing multiple papers that cite both 'Attention Is All You Need' and 'Deep Residual Learning for Image Recognition'."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3210720059",
+          "W2888641632",
+          "W2888358068",
+          "W2194775991",
+          "W3147852756"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer this question. The provided papers and relationships do not include citation information between the papers, so it is not possible to determine which papers cite both 'Attention Is All You Need' [no OpenAlex ID provided] and 'Deep Residual Learning for Image Recognition' [W2194775991].",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information or justification based on the given corpus."
+      }
+    },
+    {
+      "id": "multi_2",
+      "bucket": "multi-hop",
+      "query": "Which papers cite both 'Attention Is All You Need' and 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale', bridging NLP and vision transformer research?",
+      "expected_paper_ids": [
+        "W3175515048",
+        "W3126721948",
+        "W3116489684",
+        "W3160694286",
+        "W3171087525"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (papers_citing_both): x='Attention Is All You Need' (W2626778328), y='An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' (W3094502228)",
+        "retrieved_paper_ids": [
+          "W3175515048",
+          "W3126721948",
+          "W3116489684",
+          "W3160694286",
+          "W3171087525",
+          "W3136525061",
+          "W3204614423",
+          "W3139434170",
+          "W3188404242",
+          "W3194280054",
+          "W3137963805",
+          "W3147597595",
+          "W3215626407",
+          "W3154326567",
+          "W3195286673",
+          "W3156811085",
+          "W3176445421",
+          "W3196204467",
+          "W3174906557",
+          "W3168825659",
+          "W3186471925",
+          "W3170778815",
+          "W3198379050",
+          "W3143373604",
+          "W3132401450"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that cite both 'Attention Is All You Need' [W2626778328] and 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' [W3094502228], bridging NLP and vision transformer research, are:\n\n1. 'PVT v2: Improved baselines with pyramid vision transformer' [W3175515048] \n2. 'Is Space-Time Attention All You Need for Video Understanding?' [W3126721948] \n3. 'Training data-efficient image transformers & distillation through attention' [W3116489684] \n4. 'Conformer: Local Features Coupling Global Representations for Visual Recognition' [W3160694286] \n5. 'CoAtNet: Marrying Convolution and Attention for All Data Sizes' [W3171087525] \n6. '3D Human Pose Estimation with Spatial and Temporal Transformers' [W3136525061] \n7. 'UTNet: A Hybrid Transformer Architecture for Medical Image Segmentation' [W3204614423] \n8. 'TransFG: A Transformer Architecture for Fine-Grained Recognition' [W3139434170] \n9. 'TransMed: Transformers Advance Multi-Modal Medical Image Classification' [W3188404242] \n10. 'No-Reference Image Quality Assessment via Transformers, Relative Ranking, and Self-Consistency' [W3194280054] \n11. 'DeepViT: Towards Deeper Vision Transformer' [W3137963805] \n12. 'Learning to Estimate Hidden Motions with Global Motion Aggregation' [W3147597595] \n13. 'Florence: A New Foundation Model for Computer Vision' [W3215626407] \n14. 'M2TR: Multi-modal Multi-scale Transformers for Deepfake Detection' [W3154326567] \n15. 'TransFER: Learning Relation-aware Facial Expression Representations with Transformers' [W3195286673] \n16. 'LocalViT: Analyzing Locality in Vision Transformers' [W3156811085] \n17. 'Audioclip: Extending Clip to Image, Text and Audio' [W3176445421] \n18. 'Exploring Temporal Coherence for More General Video Face Forgery Detection' [W3196204467] \n19. 'Attention Bottlenecks for Multimodal Fusion' [W3174906557] \n20. 'CAT: Cross Attention in Vision Transformer' [W3168825659] \n21. 'Image Fusion Transformer' [W3186471925] \n22. 'You Only Look at One Sequence: Rethinking Transformer in Vision through Object Detection' [W3170778815] \n23. 'Rendezvous: Attention mechanisms for the recognition of surgical action triplets in endoscopic videos' [W3198379050] \n24. 'On the Robustness of Vision Transformers to Adversarial Examples' [W3143373604] \n25. 'How to Represent Part-Whole Hierarchies in a Neural Network' [W3132401450]\n\nThese papers all cite [W2626778328] and [W3094502228], as indicated by the provided context relationships [W3175515048] CITES [W2626778328] and [W3175515048] CITES [W3094502228], and similarly for the other papers.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, listing multiple papers that cite both 'Attention Is All You Need' and 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale'."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3119786062",
+          "W3094502228",
+          "W3168825659",
+          "W2950739196",
+          "W3209859545"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question. The provided papers do not include \"Attention Is All You Need\" [no OpenAlex ID available in the context], and there are no citation relationships provided between the papers. Therefore, it is not possible to determine which papers cite both \"Attention Is All You Need\" and \"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\" based on the given information.",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information or citations."
+      }
+    },
+    {
+      "id": "multi_3",
+      "bucket": "multi-hop",
+      "query": "Which papers cite both 'Attention Is All You Need' and 'Effective Approaches to Attention-based Neural Machine Translation'?",
+      "expected_paper_ids": [
+        "W2805516822",
+        "W2888358068",
+        "W3047855151",
+        "W2809583854",
+        "W2798649495"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (papers_citing_both): x='Attention Is All You Need' (W2626778328), y='Effective Approaches to Attention-based Neural Machine Translation' (W1902237438)",
+        "retrieved_paper_ids": [
+          "W2805516822",
+          "W2888358068",
+          "W3047855151",
+          "W2809583854",
+          "W2798649495",
+          "W2767206889",
+          "W2798858969",
+          "W2973114758",
+          "W3004665554",
+          "W3212755948",
+          "W2885185669",
+          "W3147852756",
+          "W2997573805",
+          "W2789541106",
+          "W2787752464",
+          "W2969262604",
+          "W3088999551",
+          "W3127930610",
+          "W3110267192",
+          "W3005353977",
+          "W2994199588",
+          "W3109625451",
+          "W3016504312",
+          "W2767989436",
+          "W3133652505"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that cite both \"Attention Is All You Need\" [W2626778328] and \"Effective Approaches to Attention-based Neural Machine Translation\" [W1902237438] are:\n\n1. \"Relational inductive biases, deep learning, and graph networks\" [W2805516822] \n2. \"Attention gated networks: Learning to leverage salient regions in medical images\" [W2888358068] \n3. \"Earthquake transformer\u2014an attentive deep-learning model for simultaneous earthquake detection and phase picking\" [W3047855151] \n4. \"DeepInf\" [W2809583854] \n5. \"Deep Learning for Entity Matching\" [W2798649495] \n6. \"QANet: Combining Local Convolution with Global Self-Attention for Reading Comprehension\" [W2798858969] \n7. \"SMILES-BERT\" [W2973114758] \n8. \"Wind power forecasting using attention-based gated recurrent unit network\" [W3004665554] \n9. \"Deep learning for geological hazards analysis: Data, models, applications, and opportunities\" [W3212755948] \n10. \"SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing\" [W2885185669] \n11. \"Attention, please! A survey of neural attention models in deep learning\" [W3147852756] \n12. \"Text2Sign: Towards Sign Language Production Using Neural Machine Translation and Generative Adversarial Networks\" [W2997573805] \n13. \"Self-Attention with Relative Position Representations\" [W2789541106] \n14. \"Model compression via distillation and quantization\" [W2787752464] \n15. \"An Introductory Survey on Attention Mechanisms in NLP Problems\" [W2969262604] \n16. \"Transfer learning enables the molecular transformer to predict regio- and stereoselective reactions on carbohydrates\" [W3088999551] \n17. \"TranSynergy: Mechanism-driven interpretable deep neural network for the synergistic prediction and pathway deconvolution of drug combinations\" [W3127930610] \n18. \"RobustScanner: Dynamically Enhancing Positional Clues for Robust Text Recognition\" [W3110267192] \n19. \"Exploring chemical space using natural language processing methodologies for drug discovery\" [W3005353977] \n20. \"BiLSTM with Multi-Polarity Orthogonal Attention for Implicit Sentiment Analysis\" [W2994199588] \n21. \"Deep learning models for cuffless blood pressure monitoring from PPG signals using attention mechanism\" [W3109625451] \n22. \"End-To-End Deep Learning Architecture for Continuous Blood Pressure Estimation Using Attention Mechanism\" [W3016504312] \n23. \"Weighted Transformer Network for Machine Translation\" [W2767989436] \n24. \"Neural machine translation: A review of methods, resources, and tools\" [W3133652505] \n25. \"Non-Autoregressive Neural Machine Translation\" [W2767206889]\n\nAll of these papers cite both [W2626778328] and [W1902237438] as per the given context relationships.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers all the key points in the reference, listing multiple papers that cite both 'Attention Is All You Need' and 'Effective Approaches to Attention-based Neural Machine Translation'."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W1902237438",
+          "W2626778328",
+          "W2767989436",
+          "W2888641632",
+          "W3180521376"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question, as there are no provided relationships (citations) between the papers. Without this information, it's impossible to determine which papers cite both 'Attention Is All You Need' [W2626778328] and 'Effective Approaches to Attention-based Neural Machine Translation' [W1902237438].",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information or justification based on the given context."
+      }
+    },
+    {
+      "id": "multi_4",
+      "bucket": "multi-hop",
+      "query": "Which papers cite both 'Deep Residual Learning for Image Recognition' and 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale'?",
+      "expected_paper_ids": [
+        "W3175515048",
+        "W3116489684",
+        "W3160694286",
+        "W3171087525",
+        "W3204614423"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (papers_citing_both): x='Deep Residual Learning for Image Recognition' (W2194775991), y='An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' (W3094502228)",
+        "retrieved_paper_ids": [
+          "W3175515048",
+          "W3116489684",
+          "W3160694286",
+          "W3171087525",
+          "W3204614423",
+          "W3139434170",
+          "W3194280054",
+          "W3137963805",
+          "W3176445421",
+          "W3196204467",
+          "W3168825659",
+          "W3170778815",
+          "W3159695738",
+          "W3186621246",
+          "W3204146347",
+          "W3207750165",
+          "W3168101492",
+          "W3184087575",
+          "W3204177259",
+          "W3207396986"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that cite both 'Deep Residual Learning for Image Recognition' [W2194775991] and 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' [W3094502228] are:\n\n1. 'PVT v2: Improved baselines with pyramid vision transformer' [W3175515048] \n2. 'Training data-efficient image transformers & distillation through attention' [W3116489684] \n3. 'Conformer: Local Features Coupling Global Representations for Visual Recognition' [W3160694286] \n4. 'CoAtNet: Marrying Convolution and Attention for All Data Sizes' [W3171087525] \n5. 'UTNet: A Hybrid Transformer Architecture for Medical Image Segmentation' [W3204614423] \n6. 'TransFG: A Transformer Architecture for Fine-Grained Recognition' [W3139434170] \n7. 'No-Reference Image Quality Assessment via Transformers, Relative Ranking, and Self-Consistency' [W3194280054] \n8. 'DeepViT: Towards Deeper Vision Transformer' [W3137963805] \n9. 'Audioclip: Extending Clip to Image, Text and Audio' [W3176445421] \n10. 'Exploring Temporal Coherence for More General Video Face Forgery Detection' [W3196204467] \n11. 'CAT: Cross Attention in Vision Transformer' [W3168825659] \n12. 'You Only Look at One Sequence: Rethinking Transformer in Vision through Object Detection' [W3170778815] \n13. 'M3DETR: Multi-representation, Multi-scale, Mutual-relation 3D Object Detection with Transformers' [W3159695738] \n14. 'Spatial-Temporal Transformer for Dynamic Scene Graph Generation' [W3186621246] \n15. 'MIL-VT: Multiple Instance Learning Enhanced Vision Transformer for Fundus Image Classification' [W3204146347] \n16. 'Supervision Exists Everywhere: A Data Efficient Contrastive Language-Image Pre-training Paradigm' [W3207750165] \n17. 'Shuffle Transformer: Rethinking Spatial Shuffle for Vision Transformer' [W3168101492] \n18. 'Query2Label: A Simple Transformer Way to Multi-Label Classification' [W3184087575] \n19. 'Optimized U-Net for Brain Tumor Segmentation' [W3204177259] \n20. 'Multi-Modal Sarcasm Detection with Interactive In-Modal and Cross-Modal Graphs' [W3207396986]\n\nAll of these papers cite both 'Deep Residual Learning for Image Recognition' [W2194775991] and 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' [W3094502228], as indicated by the provided context relationships.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, listing papers that cite both ResNet and ViT, including vision-transformer hybrid architectures such as PVT v2, DeiT, Conformer, CoAtNet, and UTNet."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3094502228",
+          "W3119786062",
+          "W2194775991",
+          "W3209859545",
+          "W3172942063"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question, as there are no provided relationships (citations) between the papers. Without this information, it's impossible to determine which papers cite both 'Deep Residual Learning for Image Recognition' [W2194775991] and 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' [W3094502228] or [W3119786062].",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without justification, despite the context being implicitly provided by the question itself."
+      }
+    },
+    {
+      "id": "multi_5",
+      "bucket": "multi-hop",
+      "query": "Which papers cite both 'Attention Is All You Need' and 'DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter'?",
+      "expected_paper_ids": [
+        "W3011574394",
+        "W3198659451",
+        "W3184735396",
+        "W3190730109",
+        "W3170647102"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (papers_citing_both): x='Attention Is All You Need' (W2626778328), y='DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter' (W2978017171)",
+        "retrieved_paper_ids": [
+          "W3011574394",
+          "W3198659451",
+          "W3184735396",
+          "W3190730109",
+          "W3170647102",
+          "W3156558703",
+          "W3151410070",
+          "W3174167596",
+          "W3129361063",
+          "W3120502588",
+          "W3208182228",
+          "W3017022649"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that cite both 'Attention Is All You Need' [W2626778328] and 'DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter' [W2978017171] are:\n\n1. 'Pre-trained models for natural language processing: A survey' [W3011574394] \n2. 'Pre-trained models: Past, present and future' [W3198659451] \n3. 'Align before Fuse: Vision and Language Representation Learning with Momentum Distillation' [W3184735396] \n4. 'An introduction to Deep Learning in Natural Language Processing: Models, techniques, and tools' [W3190730109] \n5. 'Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better' [W3170647102] \n6. 'Hierarchical Multi-modal Contextual Attention Network for Fake News Detection' [W3156558703] \n7. 'Automated radiology report generation using conditioned transformers' [W3151410070] \n8. 'AI-based language models powering drug discovery and development' [W3174167596] \n9. 'Challenges of Hate Speech Detection in Social Media' [W3129361063] \n10. 'Evaluating Deep Learning Approaches for Covid19 Fake News Detection' [W3120502588] \n11. 'BERT based clinical knowledge extraction for biomedical knowledge graph construction and analysis' [W3208182228] \n12. 'Training with Quantization Noise for Extreme Model Compression' [W3017022649]\n\nThese papers all cite both [W2626778328] and [W2978017171], as indicated by the context relationships.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, including NLP pretrained-model surveys and related work."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W2978017171",
+          "W2966715458",
+          "W3202548348",
+          "W2990188683",
+          "W2937297214"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question. The provided papers do not include 'Attention Is All You Need', and there are no citation relationships listed between the papers. Therefore, it is not possible to determine which papers cite both 'Attention Is All You Need' and 'DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter' [W2978017171].",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information or citations."
+      }
+    },
+    {
+      "id": "multi_6",
+      "bucket": "multi-hop",
+      "query": "What papers directly cite 'Attention Is All You Need'?",
+      "expected_paper_ids": [
+        "W3177828909",
+        "W3094502228",
+        "W2981731882",
+        "W3152893301",
+        "W2978017171"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (citation_lineage, hops=2): seed='Attention Is All You Need' (W2626778328)",
+        "retrieved_paper_ids": [
+          "W3177828909",
+          "W3094502228",
+          "W2981731882",
+          "W3152893301",
+          "W2978017171",
+          "W2892035503",
+          "W2988916019",
+          "W3102100346",
+          "W2805516822",
+          "W3212386989",
+          "W3175515048",
+          "W2936695845",
+          "W2888358068",
+          "W3016970897",
+          "W2966715458",
+          "W3155072588",
+          "W2914120296",
+          "W2962369866",
+          "W3022643593",
+          "W3011574394",
+          "W3177813494",
+          "W2980708516",
+          "W3126721948",
+          "W3047863327",
+          "W3012871709"
+        ],
+        "recall": 1.0,
+        "answer": "The following papers directly cite \"Attention Is All You Need\" [W2626778328]: \n- \"Highly accurate protein structure prediction with AlphaFold\" [W3177828909] \n- \"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\" [W3094502228] \n- \"Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI\" [W2981731882] \n- \"Graph neural networks: A review of methods and applications\" [W3152893301] \n- \"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter\" [W2978017171] \n- \"Deep learning for time series classification: a review\" [W2892035503] \n- \"Deep Learning for Generic Object Detection: A Survey\" [W2988916019] \n- \"A review of uncertainty quantification in deep learning: Techniques, applications and challenges\" [W3102100346] \n- \"Relational inductive biases, deep learning, and graph networks\" [W2805516822] \n- \"Attention mechanisms in computer vision: A survey\" [W3212386989] \n- \"PVT v2: Improved baselines with pyramid vision transformer\" [W3175515048] \n- \"BERTScore: Evaluating Text Generation with BERT\" [W2936695845] \n- \"Attention gated networks: Learning to leverage salient regions in medical images\" [W2888358068] \n- \"Shortcut learning in deep neural networks\" [W3016970897] \n- \"ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks\" [W2966715458] \n- \"Image Super-Resolution Via Iterative Refinement\" [W3155072588] \n- \"Cross-lingual Language Model Pretraining\" [W2914120296] \n- \"Unsupervised Data Augmentation for Consistency Training\" [W2962369866] \n- \"Time-series forecasting with deep learning: a survey\" [W3022643593] \n- \"Pre-trained models for natural language processing: A survey\" [W3011574394] \n- \"Evaluating Large Language Models Trained on Code\" [W3177813494] \n- \"How to Fine-Tune BERT for Text Classification?\" [W2980708516] \n- \"Is Space-Time Attention All You Need for Video Understanding?\" [W3126721948] \n- \"Machine learning for combinatorial optimization: A methodological tour d'horizon\" [W3047863327] \n- \"Heterogeneous Graph Transformer\" [W3012871709] \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n-  \n\nNote that the list only includes papers that are present in the provided context. There may be other papers that cite \"Attention Is All You Need\" [W2626778328] that are not included in this list.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers the key points in the reference, including papers like AlphaFold, Vision Transformer, XAI survey, GNN review, and DistilBERT that directly cite 'Attention Is All You Need'."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W2789541106",
+          "W2888641632",
+          "W3154414470",
+          "W2969262604",
+          "W3120633509"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question. The provided papers do not include the paper \"Attention Is All You Need\", and there are no citation relationships listed that would indicate which papers directly cite it  is not present in the context. \n\nHowever, some of the provided papers seem to be related to attention mechanisms, such as [W2789541106], [W2888641632], [W3154414470], [W2969262604], and [W3120633509], but without explicit citation relationships or the original paper, we cannot determine which papers directly cite \"Attention Is All You Need\".",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to provide a direct answer without justification, failing to address the question about papers that directly cite 'Attention Is All You Need'."
+      }
+    },
+    {
+      "id": "multi_7",
+      "bucket": "multi-hop",
+      "query": "What papers directly cite 'Deep Residual Learning for Image Recognition'?",
+      "expected_paper_ids": [
+        "W3177828909",
+        "W3094502228",
+        "W2626778328",
+        "W3152893301",
+        "W2892035503"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (citation_lineage, hops=2): seed='Deep Residual Learning for Image Recognition' (W2194775991)",
+        "retrieved_paper_ids": [
+          "W3177828909",
+          "W3094502228",
+          "W2626778328",
+          "W3152893301",
+          "W2892035503",
+          "W2988916019",
+          "W3212386989",
+          "W3175515048",
+          "W2966715458",
+          "W3155072588",
+          "W2962369866",
+          "W3012871709",
+          "W2742947407",
+          "W2895340641",
+          "W3038930935",
+          "W3047855151",
+          "W3116489684",
+          "W2766453196",
+          "W3159196909",
+          "W3198659451",
+          "W3034722190",
+          "W2948210185",
+          "W3172942063",
+          "W2890952074",
+          "W3160694286"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that directly cite 'Deep Residual Learning for Image Recognition' [W2194775991] are:\n\n- [W2626778328] \"Attention Is All You Need\" [W2626778328]\n- [W3177828909] \"Highly accurate protein structure prediction with AlphaFold\" [W3177828909]\n- [W3094502228] \"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\" [W3094502228]\n- [W3152893301] \"Graph neural networks: A review of methods and applications\" [W3152893301]\n- [W2892035503] \"Deep learning for time series classification: a review\" [W2892035503]\n- [W2988916019] \"Deep Learning for Generic Object Detection: A Survey\" [W2988916019]\n- [W3212386989] \"Attention mechanisms in computer vision: A survey\" [W3212386989]\n- [W3175515048] \"PVT v2: Improved baselines with pyramid vision transformer\" [W3175515048]\n- [W2966715458] \"ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks\" [W2966715458]\n- [W3155072588] \"Image Super-Resolution Via Iterative Refinement\" [W3155072588]\n- [W2962369866] \"Unsupervised Data Augmentation for Consistency Training\" [W2962369866]\n- [W3012871709] \"Heterogeneous Graph Transformer\" [W3012871709]\n- [W2742947407] \"Recent Trends in Deep Learning Based Natural Language Processing\" [W2742947407]\n- [W2895340641] \"PSANet: Point-wise Spatial Attention Network for Scene Parsing\" [W2895340641]\n- [W3038930935] \"Deepfakes and beyond: A Survey of face manipulation and fake detection\" [W3038930935]\n- [W3047855151] \"Earthquake transformer\u2014an attentive deep-learning model for simultaneous earthquake detection and phase picking\" [W3047855151]\n- [W3116489684] \"Training data-efficient image transformers & distillation through attention\" [W3116489684]\n- [W2766453196] \"Graph Attention Networks\" [W2766453196]\n- [W3159196909] \"A survey of modern deep learning based object detection models\" [W3159196909]\n- [W3198659451] \"Pre-trained models: Past, present and future\" [W3198659451]\n- [W3034722190] \"VectorNet: Encoding HD Maps and Agent Dynamics From Vectorized Representation\" [W3034722190]\n- [W2948210185] \"When Does Label Smoothing Help?\" [W2948210185]\n- [W3172942063] \"Scaling Vision Transformers\" [W3172942063]\n- [W2890952074] \"Deep Audio-Visual Speech Recognition\" [W2890952074]\n- [W3160694286] \"Conformer: Local Features Coupling Global Representations for Visual Recognition\" [W3160694286]\n\nNote that these papers are listed as directly citing 'Deep Residual Learning for Image Recognition' [W2194775991] based on the provided context relationships. However, it's worth noting that the relationships provided are mostly between [W2626778328] and other papers, and then between [W2626778328] and [W2194775991]. Therefore, while [W2626778328] directly cites [W2194775991], the other papers may be citing [W2194775991] indirectly through [W2626778328] or other papers.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer provides a comprehensive list of papers that directly cite 'Deep Residual Learning for Image Recognition', covering key points mentioned in the reference, including AlphaFold, ViT, 'Attention Is All You Need', and reviews of GNN and time-series classification."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W2194775991",
+          "W3197417533",
+          "W2805163084",
+          "W3128633047",
+          "W3170647102"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question as there are no provided relationships (citations) between the papers. Without this information, it's impossible to determine which papers directly cite 'Deep Residual Learning for Image Recognition' [W2194775991].",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information or justification based on general knowledge."
+      }
+    },
+    {
+      "id": "multi_8",
+      "bucket": "multi-hop",
+      "query": "What papers directly cite 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale'?",
+      "expected_paper_ids": [
+        "W3175515048",
+        "W3126721948",
+        "W3116489684",
+        "W3160694286",
+        "W3171087525"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (citation_lineage, hops=2): seed='An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' (W3094502228)",
+        "retrieved_paper_ids": [
+          "W3175515048",
+          "W3126721948",
+          "W3116489684",
+          "W3160694286",
+          "W3171087525",
+          "W3136525061",
+          "W3204614423",
+          "W3139434170",
+          "W3188404242",
+          "W3194280054",
+          "W3137963805",
+          "W3147597595",
+          "W3215626407",
+          "W3154326567",
+          "W3195286673",
+          "W3156811085",
+          "W3176445421",
+          "W3196204467",
+          "W3174906557",
+          "W3168825659",
+          "W3186471925",
+          "W3170778815",
+          "W3198379050",
+          "W3143373604",
+          "W3132401450"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that directly cite 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' [W3094502228] are:\n\n- [W3175515048] \"PVT v2: Improved baselines with pyramid vision transformer\" [W3175515048] \n- [W3126721948] \"Is Space-Time Attention All You Need for Video Understanding?\" [W3126721948] \n- [W3116489684] \"Training data-efficient image transformers & distillation through attention\" [W3116489684] \n- [W3160694286] \"Conformer: Local Features Coupling Global Representations for Visual Recognition\" [W3160694286] \n- [W3171087525] \"CoAtNet: Marrying Convolution and Attention for All Data Sizes\" [W3171087525] \n- [W3136525061] \"3D Human Pose Estimation with Spatial and Temporal Transformers\" [W3136525061] \n- [W3204614423] \"UTNet: A Hybrid Transformer Architecture for Medical Image Segmentation\" [W3204614423] \n- [W3139434170] \"TransFG: A Transformer Architecture for Fine-Grained Recognition\" [W3139434170] \n- [W3188404242] \"TransMed: Transformers Advance Multi-Modal Medical Image Classification\" [W3188404242] \n- [W3194280054] \"No-Reference Image Quality Assessment via Transformers, Relative Ranking, and Self-Consistency\" [W3194280054] \n- [W3137963805] \"DeepViT: Towards Deeper Vision Transformer\" [W3137963805] \n- [W3147597595] \"Learning to Estimate Hidden Motions with Global Motion Aggregation\" [W3147597595] \n- [W3215626407] \"Florence: A New Foundation Model for Computer Vision\" [W3215626407] \n- [W3154326567] \"M2TR: Multi-modal Multi-scale Transformers for Deepfake Detection\" [W3154326567] \n- [W3195286673] \"TransFER: Learning Relation-aware Facial Expression Representations with Transformers\" [W3195286673] \n- [W3156811085] \"LocalViT: Analyzing Locality in Vision Transformers\" [W3156811085] \n- [W3176445421] \"Audioclip: Extending Clip to Image, Text and Audio\" [W3176445421] \n- [W3196204467] \"Exploring Temporal Coherence for More General Video Face Forgery Detection\" [W3196204467] \n- [W3174906557] \"Attention Bottlenecks for Multimodal Fusion\" [W3174906557] \n- [W3168825659] \"CAT: Cross Attention in Vision Transformer\" [W3168825659] \n- [W3186471925] \"Image Fusion Transformer\" [W3186471925] \n- [W3170778815] \"You Only Look at One Sequence: Rethinking Transformer in Vision through Object Detection\" [W3170778815] \n- [W3198379050] \"Rendezvous: Attention mechanisms for the recognition of surgical action triplets in endoscopic videos\" [W3198379050] \n- [W3143373604] \"On the Robustness of Vision Transformers to Adversarial Examples\" [W3143373604] \n- [W3132401450] \"How to Represent Part-Whole Hierarchies in a Neural Network\" [W3132401450] \n\nThese papers all cite [W3094502228] according to the provided context relationships.",
+        "refused": false,
+        "correctness": 0.5,
+        "correctness_reasoning": "The answer includes some of the key papers that directly cite the Vision Transformer paper, such as PVT v2, Conformer, and CoAtNet, but also lists many other papers that are not mentioned in the reference."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W3119786062",
+          "W3094502228",
+          "W3209859545",
+          "W3001555892",
+          "W3194280054"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question as there are no provided relationships (citations) between the papers. The papers are only related by vector matching, which does not indicate direct citations. Therefore, we cannot determine which papers directly cite 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale' based on the given information.",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information or citations."
+      }
+    },
+    {
+      "id": "multi_9",
+      "bucket": "multi-hop",
+      "query": "What papers directly cite 'DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter'?",
+      "expected_paper_ids": [
+        "W3011574394",
+        "W3198659451",
+        "W3184735396",
+        "W3190730109",
+        "W3170647102"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (citation_lineage, hops=2): seed='DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter' (W2978017171)",
+        "retrieved_paper_ids": [
+          "W3011574394",
+          "W3198659451",
+          "W3184735396",
+          "W3190730109",
+          "W3170647102",
+          "W3156558703",
+          "W3151410070",
+          "W3174167596",
+          "W3129361063",
+          "W3120502588",
+          "W3208182228",
+          "W3017022649",
+          "W3116489684",
+          "W3215626407",
+          "W3155368131",
+          "W3207750165",
+          "W3199468579"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that directly cite 'DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter' [W2978017171] are:\n\n- [W3011574394] \"Pre-trained models for natural language processing: A survey\" [W3011574394] \n- [W3198659451] \"Pre-trained models: Past, present and future\" [W3198659451] \n- [W3184735396] \"Align before Fuse: Vision and Language Representation Learning with Momentum Distillation\" [W3184735396] \n- [W3190730109] \"An introduction to Deep Learning in Natural Language Processing: Models, techniques, and tools\" [W3190730109] \n- [W3170647102] \"Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better\" [W3170647102] \n- [W3156558703] \"Hierarchical Multi-modal Contextual Attention Network for Fake News Detection\" [W3156558703] \n- [W3151410070] \"Automated radiology report generation using conditioned transformers\" [W3151410070] \n- [W3174167596] \"AI-based language models powering drug discovery and development\" [W3174167596] \n- [W3129361063] \"Challenges of Hate Speech Detection in Social Media\" [W3129361063] \n- [W3120502588] \"Evaluating Deep Learning Approaches for Covid19 Fake News Detection\" [W3120502588] \n- [W3208182228] \"BERT based clinical knowledge extraction for biomedical knowledge graph construction and analysis\" [W3208182228] \n- [W3017022649] \"Training with Quantization Noise for Extreme Model Compression\" [W3017022649] \n- [W3116489684] \"Training data-efficient image transformers & distillation through attention\" [W3116489684] \n- [W3215626407] \"Florence: A New Foundation Model for Computer Vision\" [W3215626407] \n- [W3155368131] \"Empowering News Recommendation with Pre-trained Language Models\" [W3155368131] \n- [W3207750165] \"Supervision Exists Everywhere: A Data Efficient Contrastive Language-Image Pre-training Paradigm\" [W3207750165] \n- [W3199468579] \"Deep contextualized text representation and learning for fake news detection\" [W3199468579]\n\nThese papers all have a direct citation relationship with [W2978017171], as indicated by the CONTEXT RELATIONSHIPS.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers all the key points in the reference, including pretrained-model surveys, Align before Fuse, an intro to deep learning in NLP, and an efficient deep learning survey, as well as additional papers that directly cite DistilBERT."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W2978017171",
+          "W2950130316",
+          "W3117866035",
+          "W2996403597",
+          "W2936695845"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question, as there are no provided relationships (citations) between the papers. The vector_match relations are not indicative of direct citations. Therefore, we cannot determine which papers directly cite 'DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter' [W2978017171].",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information or justification based on the given context."
+      }
+    },
+    {
+      "id": "multi_10",
+      "bucket": "multi-hop",
+      "query": "Which papers cite both 'Attention Is All You Need' and 'Graph neural networks: A review of methods and applications'?",
+      "expected_paper_ids": [
+        "W3097300053",
+        "W3175925542",
+        "W2944143243"
+      ],
+      "papertrail": {
+        "route_taken": "graph-only (papers_citing_both): x='Attention Is All You Need' (W2626778328), y='Graph neural networks: A review of methods and applications' (W3152893301)",
+        "retrieved_paper_ids": [
+          "W3097300053",
+          "W3175925542",
+          "W2944143243"
+        ],
+        "recall": 1.0,
+        "answer": "The papers that cite both 'Attention Is All You Need' [W2626778328] and 'Graph neural networks: A review of methods and applications' [W3152893301] are:\n\n1. 'Graph Neural Networks in Recommender Systems: A Survey' [W3097300053], which cites both [W2626778328] and [W3152893301] [W3097300053].\n2. 'Spatial-temporal graph neural network for traffic forecasting: An overview and open research issues' [W3175925542], which cites both [W2626778328] and [W3152893301] [W3175925542].\n3. 'Deep Closest Point: Learning Representations for Point Cloud Registration' [W2944143243], which cites both [W2626778328] and [W3152893301] [W2944143243].\n\nAll of these relationships are marked as (structured, confidence=1.0) in the CONTEXT RELATIONSHIPS, indicating that they are reliable.",
+        "refused": false,
+        "correctness": 1.0,
+        "correctness_reasoning": "The answer is factually correct and covers all key points in the reference, including the specific papers that cite both 'Attention Is All You Need' and 'Graph neural networks: A review of methods and applications'."
+      },
+      "baseline": {
+        "route_taken": "vanilla-rag (vector-only baseline)",
+        "retrieved_paper_ids": [
+          "W2766453196",
+          "W2963241951",
+          "W2792839479",
+          "W3152893301",
+          "W3082034060"
+        ],
+        "recall": 0.0,
+        "answer": "Unfortunately, the context is insufficient to answer the question. The provided papers do not include 'Attention Is All You Need', and there are no citation relationships listed between the provided papers and 'Attention Is All You Need' or between the papers themselves. Therefore, it is not possible to determine which papers cite both 'Attention Is All You Need' and 'Graph neural networks: A review of methods and applications' based on the given information.",
+        "refused": false,
+        "correctness": 0.0,
+        "correctness_reasoning": "The answer refuses to address the question without providing any relevant information or citations."
+      }
+    }
+  ]
+}

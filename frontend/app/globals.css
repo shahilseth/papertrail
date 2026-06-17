@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --canvas:                #fdfcfc;
+  --ink:                   #201d1d;
+  --ink-deep:              #0f0000;
+  --charcoal:              #302c2c;
+  --body-color:            #424245;
+  --mute:                  #646262;
+  --stone:                 #6e6e73;
+  --ash:                   #9a9898;
+  --surface-soft:          #f8f7f7;
+  --surface-card:          #f1eeee;
+  --surface-dark:          #201d1d;
+  --surface-dark-elevated: #302c2c;
+  --hairline:              rgba(15, 0, 0, 0.12);
+  --hairline-strong:       #646262;
+  --on-dark:               #fdfcfc;
+  --on-dark-mute:          #9a9898;
+  --accent:                #007aff;
+  --success:               #30d158;
+  --warning:               #ff9f0a;
+  --danger:                #ff3b30;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular,
+    Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--canvas);
+  min-height: 100vh;
+}
+
+.col {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.hairline       { border-top: 1px solid var(--hairline); }
+.hairline-b     { border-bottom: 1px solid var(--hairline); }
+.hairline-strong { border-top: 1px solid var(--hairline-strong); }
+
+/* buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--ink);
+  color: var(--canvas);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 2;
+  padding: 4px 20px;
+  height: 36px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-primary:active { background-color: var(--ink-deep); }
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 2;
+  padding: 4px 20px;
+  height: 36px;
+  border-radius: 4px;
+  border: 1px solid var(--hairline-strong);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: flex-start;
+  background-color: var(--canvas);
+  color: var(--body-color);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid var(--hairline-strong);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+.chip:hover { border-color: var(--ink); color: var(--ink); }
+
+.input-field {
+  width: 100%;
+  background-color: var(--surface-soft);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  padding: 10px 14px;
+  border-radius: 4px;
+  border: 1px solid var(--hairline);
+  outline: none;
+}
+.input-field:focus {
+  background-color: var(--canvas);
+  border-color: var(--ink);
+}
+.input-field::placeholder { color: var(--ash); }
+
+.badge-dark {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--surface-dark);
+  color: var(--on-dark);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 2;
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.tui-prompt {
+  background-color: var(--surface-dark-elevated);
+  color: var(--on-dark);
+  font-family: inherit;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+/* citation marker inline */
+.cite-marker {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--surface-card);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0 4px;
+  border-radius: 4px;
+  margin: 0 1px;
+  cursor: pointer;
+  border: 1px solid var(--hairline);
+  vertical-align: middle;
+}
+.cite-marker:hover { background-color: var(--surface-soft); }

@@ -1,0 +1,36 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Generated output / caches
+out/
+.cache/
+ingestion/cache/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Claude Code local settings (not project config)
+.claude/
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+files/rules.md
+CLAUDE.md
+AGENTS.md
+CLAUDE.md
+AGENTS.md
+files/project_requirement_document.md
+files/app_flow.md
+files/implementation_plan.md
+files/tracker.md
