@@ -14,9 +14,11 @@ case surfaces as a refused=True response (same shape as a normal answer) so
 the frontend doesn't need a special code path.
 """
 
+import asyncio
 import json
 import logging
 import os
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -39,15 +41,6 @@ _BOTH_DOWN_MSG = (
     "Please try again in a moment."
 )
 
-app = FastAPI(title="PaperTrail API")
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
-    allow_methods=["GET", "POST"],
-    allow_headers=["*"],
-)
-
 _driver = None
 
 
@@ -56,6 +49,45 @@ def get_driver():
     if _driver is None:
         _driver = db.get_driver()
     return _driver
+
+
+def _ping_neo4j():
+    """Trivial Cypher query — keeps Neo4j Aura Free awake (pauses after ~3 days idle)."""
+    driver = get_driver()
+    with driver.session() as s:
+        s.run("RETURN 1 AS ping").consume()
+
+
+async def _keepalive_loop():
+    """Ping Neo4j every 47 h in the background. Fires in the server process itself."""
+    while True:
+        await asyncio.sleep(47 * 3600)
+        try:
+            await asyncio.to_thread(_ping_neo4j)
+            logger.info("[keepalive] Neo4j ping OK")
+        except Exception as exc:
+            logger.warning("[keepalive] Neo4j ping failed: %s", exc)
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    asyncio.create_task(_keepalive_loop())
+    yield
+
+
+app = FastAPI(title="PaperTrail API", lifespan=lifespan)
+
+_allowed_origins = ["http://localhost:3000", "http://127.0.0.1:3000"]
+_frontend_origin = os.environ.get("ALLOWED_ORIGIN", "").strip()
+if _frontend_origin:
+    _allowed_origins.append(_frontend_origin)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=_allowed_origins,
+    allow_methods=["GET", "POST"],
+    allow_headers=["*"],
+)
 
 
 class QueryRequest(BaseModel):
